@@ -85,6 +85,10 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
+      NOTES: |
+        Download **carpeek-cam.apk** below and open it on your phone (Android 11 or newer). Then follow the [install steps](https://github.com/${{ github.repository }}#install-it-on-a-phone-and-use-it-in-a-car) to see it in your car.
+
+        Use it only for parking or at crawling speed. The speed limit that hides the picture needs a GPS signal.
     steps:
       - name: Stop if the APK is not signed
         if: needs.build.outputs.signed != 'true'
@@ -95,4 +99,4 @@ jobs:
       - name: Publish the APK on the Releases page
         run: |
           gh run download "$GITHUB_RUN_ID" --name carpeek-cam-apk
-          gh release create "$GITHUB_REF_NAME" carpeek-cam.apk --verify-tag --generate-notes --title "CarPeek Cam $GITHUB_REF_NAME"
+          gh release create "$GITHUB_REF_NAME" carpeek-cam.apk --verify-tag --title "CarPeek Cam $GITHUB_REF_NAME" --notes "$NOTES"

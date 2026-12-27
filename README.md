@@ -6,7 +6,9 @@ A passenger holds the phone near the front-left wheel, and the driver sees the w
 
 ![A passenger points the phone at the front-left wheel, and the driver sees it live on the car screen](.github/images/how-it-works.svg)
 
-> **Status:** personal project, version 1.0. It isn't tied to any car brand and should work in any car with Android Auto. So far it has been tested on multiple phones, in a real car, and on Google's Desktop Head Unit (a car screen simulator). A later fix for a crash when switching lenses quickly has not been tested on a phone yet.
+**[Download the APK](https://github.com/umesh-here/carpeek-cam/releases/latest/download/carpeek-cam.apk)** and follow the [install steps](#install-it-on-a-phone-and-use-it-in-a-car).
+
+> **Status:** personal project, version 1.0. It isn't tied to any car brand and should work in any car with Android Auto. So far it has been tested on multiple phones, in a real car (including the speed limit while driving), and on Google's Desktop Head Unit (a car screen simulator).
 
 ## Features
 
@@ -63,7 +65,7 @@ Don't reinstall while the app is open on the car screen, because Android Auto ca
 
 You don't need a computer for this part, only the APK file.
 
-1. Copy the APK to the phone and open it. If Android asks, allow your file app to install unknown apps.
+1. On the phone, [download the APK](https://github.com/umesh-here/carpeek-cam/releases/latest/download/carpeek-cam.apk) and open it. If Android asks, allow your browser or file app to install unknown apps.
 2. **Samsung phones:** if the install is blocked, turn off **Auto Blocker** in the phone's security settings, install the app, then turn it back on.
 3. Open the phone's **Android Auto** settings, scroll down and tap **Version** about 10 times to turn on developer mode.
 4. Open the **⋮** menu, choose **Developer settings** and turn on **Unknown sources**.
