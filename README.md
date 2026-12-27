@@ -2,11 +2,13 @@
 
 See your phone's back camera live on your car's Android Auto screen.
 
+[![Download the APK](.github/images/download-button.svg)](https://github.com/umesh-here/carpeek-cam/releases/latest/download/carpeek-cam.apk)
+
+For Android 11 or newer. After downloading, follow the [install steps](#install-it-on-a-phone-and-use-it-in-a-car). All versions are on the [Releases page](https://github.com/umesh-here/carpeek-cam/releases).
+
 A passenger holds the phone near the front-left wheel, and the driver sees the wheel and kerb on the dash while parking at crawling speed.
 
 ![A passenger points the phone at the front-left wheel, and the driver sees it live on the car screen](.github/images/how-it-works.svg)
-
-**[Download the APK](https://github.com/umesh-here/carpeek-cam/releases/latest/download/carpeek-cam.apk)** and follow the [install steps](#install-it-on-a-phone-and-use-it-in-a-car).
 
 > **Status:** personal project, version 1.0. It isn't tied to any car brand and should work in any car with Android Auto. So far it has been tested on multiple phones, in a real car (including the speed limit while driving), and on Google's Desktop Head Unit (a car screen simulator).
 
