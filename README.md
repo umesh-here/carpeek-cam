@@ -132,6 +132,9 @@ adb logcat -s WheelCam
 
 ## Known limits
 
+- **It needs developer mode in Android Auto.** By default, Google doesn't let Android Auto show apps installed from outside the Play Store. The APK can install with developer mode off, but the app normally won't appear on the car screen until you turn on developer mode and **Unknown sources** in Android Auto's settings ([steps 3 and 4](#install-it-on-a-phone-and-use-it-in-a-car)). This is separate from the phone's own developer options.
+- **Installing may get harder from 2027.** Google plans to [block apps from unregistered developers](https://developer.android.com/developer-verification) on most Android phones. Unless CarPeek Cam is registered with Google by then, you would have to turn on the phone's developer options and go through a one-time setup with a restart and a 24-hour wait. Installing from a computer with `adb` isn't affected.
+- **Some phones block the install at first.** Android asks you to allow unknown apps, and Samsung's Auto Blocker may need to be turned off during the install.
 - **Not suitable for a public Play Store release as it is.** Google's [car app quality rules](https://developer.android.com/docs/quality-guidelines/car-app-quality) don't allow video on the car screen for this type of app.
 - On Android 11 and 12, the car pop-up doesn't appear.
 - 1920 x 1080 may not reach 30 fps. The test phone measured 16 to 28 fps.
