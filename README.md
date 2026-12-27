@@ -6,7 +6,7 @@ A passenger holds the phone near the front-left wheel, and the driver sees the w
 
 ![A passenger points the phone at the front-left wheel, and the driver sees it live on the car screen](.github/images/how-it-works.svg)
 
-> **Status:** personal project, version 1.0. Tested and working in a Maruti Suzuki Brezza, and on Google's Desktop Head Unit (a car screen simulator) with a Samsung SM-G990E. A later fix for a crash when switching lenses quickly has not been tested on a phone yet.
+> **Status:** personal project, version 1.0. It isn't tied to any car brand and should work in any car with Android Auto. So far it has been tested in one real car, and on Google's Desktop Head Unit (a car screen simulator) with a Samsung SM-G990E. A later fix for a crash when switching lenses quickly has not been tested on a phone yet.
 
 ## Features
 
