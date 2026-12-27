@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="t d" font-family="'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif"><title id="t">How CarPeek Cam works</title><desc id="d">A passenger standing on the kerb points a phone at the front-left wheel of a parking car. The car screen shows a live view of the wheel and kerb.</desc><style>
+.roll{animation:roll 6s ease-in-out infinite alternate}
+.creep{animation:creep 6s ease-in-out infinite alternate}
+.near{animation:near 6s ease-in-out infinite alternate}
+.blink{animation:blink 1.4s ease-in-out infinite}
+.flow{stroke-dasharray:4 14;animation:flow 1.2s linear infinite}
+.beam{animation:beam 2.8s ease-in-out infinite}
+.needle{animation:needle 8s ease-in-out infinite}
+.live2{animation:live2 8s ease-in-out infinite}
+.hid2{animation:hid2 8s ease-in-out infinite}
+@keyframes roll{from{transform:rotate(0deg)}to{transform:rotate(-150deg)}}
+@keyframes creep{from{transform:translate(20px,34px)}to{transform:translate(0,0)}}
+@keyframes near{from{transform:translateY(22px)}to{transform:translateY(0)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes flow{to{stroke-dashoffset:-18}}
+@keyframes beam{0%,100%{opacity:.28}50%{opacity:.5}}
+@keyframes needle{0%,25%{transform:rotate(-60deg)}45%,80%{transform:rotate(40deg)}100%{transform:rotate(-60deg)}}
+@keyframes live2{0%,30%{opacity:1}37%,86%{opacity:0}94%,100%{opacity:1}}
+@keyframes hid2{0%,30%{opacity:0}37%,86%{opacity:1}94%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.live2{opacity:0}.needle{transform:rotate(40deg)}}
+</style><rect width="1200" height="560" rx="28" fill="#0D3B38"/>
+<clipPath id="road"><rect x="40" y="60" width="470" height="400" rx="18"/></clipPath>
+<g clip-path="url(#road)"><rect x="40" y="60" width="470" height="400" fill="#475569"/><rect x="40" y="60" width="54" height="400" fill="#94a3b8"/><rect x="92" y="60" width="20" height="40.5" fill="#1f2937"/><rect x="92" y="100" width="20" height="40.5" fill="#FACC15"/><rect x="92" y="140" width="20" height="40.5" fill="#1f2937"/><rect x="92" y="180" width="20" height="40.5" fill="#FACC15"/><rect x="92" y="220" width="20" height="40.5" fill="#1f2937"/><rect x="92" y="260" width="20" height="40.5" fill="#FACC15"/><rect x="92" y="300" width="20" height="40.5" fill="#1f2937"/><rect x="92" y="340" width="20" height="40.5" fill="#FACC15"/><rect x="92" y="380" width="20" height="40.5" fill="#1f2937"/><rect x="92" y="420" width="20" height="40.5" fill="#FACC15"/>
+<path d="M482,60V460" stroke="#e2e8f0" stroke-width="5" stroke-dasharray="34 26" opacity=".7"/><g class="creep"><g transform="translate(345,262)">
+<rect x="-84" y="-104" width="22" height="56" rx="8" fill="#15191e" transform="rotate(-10 -73 -76)"/><rect x="62" y="-104" width="22" height="56" rx="8" fill="#15191e" transform="rotate(-10 73 -76)"/>
+<rect x="-84" y="66" width="22" height="56" rx="8" fill="#15191e"/><rect x="62" y="66" width="22" height="56" rx="8" fill="#15191e"/>
+<path d="M-72,-110Q-68,-158 -30,-162H30Q68,-158 72,-110V128Q70,160 36,162H-36Q-70,160 -72,128Z" fill="#f8fafc"/>
+<path d="M-54,-62Q0,-88 54,-62L46,-18Q0,-30 -46,-18Z" fill="#134E4A"/><path d="M-44,88Q0,98 44,88L52,122Q0,136 -52,122Z" fill="#134E4A"/>
+<path d="M-60,-46L-52,-8V78L-60,104Z M60,-46L52,-8V78L60,104Z" fill="#134E4A"/>
+<path d="M-62,-140q8,-14 24,-16l-4,12z M62,-140q-8,-14 -24,-16l4,12z" fill="#fde68a"/>
+</g></g><path class="beam" d="M196,142L292,150L286,226Z" fill="#5eead4"/>
+<g><ellipse cx="140" cy="122" rx="31" ry="22" fill="#F59E0B" transform="rotate(24 140 122)"/><path d="M156,134L186,138M152,108L186,130" stroke="#F59E0B" stroke-width="13" stroke-linecap="round"/><circle cx="138" cy="118" r="16" fill="#3b2a20"/>
+<rect x="180" y="116" width="14" height="42" rx="4" fill="#0f172a" stroke="#fff" stroke-width="2.5" transform="rotate(14 187 137)"/></g></g>
+<path class="flow" d="M196,120C300,18 520,16 640,120" fill="none" stroke="#5eead4" stroke-width="5" stroke-linecap="round"/>
+<rect x="590" y="100" width="570" height="350" rx="26" fill="#0b1015" stroke="#2b3640" stroke-width="3"/>
+<clipPath id="v1"><rect width="530" height="264" rx="13.2"/></clipPath>
+<g transform="translate(610,120)"><g clip-path="url(#v1)"><rect width="530" height="264" fill="#7b8794"/><rect y="211.2" width="530" height="52.8" fill="#5b6672"/>
+<path d="M63.6,0V132.0Q63.6,163.7 106.0,163.7H166.1A109.5,109.5 0 0 1 385.1,163.7H530V0Z" fill="#f1f5f9"/>
+<path d="M166.1,163.7A109.5,109.5 0 0 1 385.1,163.7Z" fill="#0b0f13"/>
+<path d="M63.6,42.2h53.0q15.9,26.4 -10.6,34.3h-42.4z" fill="#fde68a"/>
+<ellipse cx="275.6" cy="235.0" rx="94.2" ry="11.7" fill="#000" opacity=".35"/>
+<g transform="translate(275.6,145.20000000000002)"><g class="roll"><circle r="89.76" fill="#15191e"/><circle r="83.5" fill="none" stroke="#2b323a" stroke-width="4.5"/><circle r="61.0" fill="#cbd5e1"/><circle r="53.9" fill="#334155"/><path d="M-9.0,0L-6.3,-56.5L6.3,-56.5L9.0,0Z" fill="#e2e8f0" transform="rotate(0)"/><path d="M-9.0,0L-6.3,-56.5L6.3,-56.5L9.0,0Z" fill="#e2e8f0" transform="rotate(72)"/><path d="M-9.0,0L-6.3,-56.5L6.3,-56.5L9.0,0Z" fill="#e2e8f0" transform="rotate(144)"/><path d="M-9.0,0L-6.3,-56.5L6.3,-56.5L9.0,0Z" fill="#e2e8f0" transform="rotate(216)"/><path d="M-9.0,0L-6.3,-56.5L6.3,-56.5L9.0,0Z" fill="#e2e8f0" transform="rotate(288)"/><circle r="15.3" fill="#f8fafc"/><circle r="7.2" fill="#0D9488"/></g></g>
+<g class="near"><rect y="237.6" width="530" height="9.2" fill="#d1d5db"/><rect x="0.0" y="246.84" width="53.5" height="52.800000000000004" fill="#1f2937"/><rect x="53.0" y="246.84" width="53.5" height="52.800000000000004" fill="#FACC15"/><rect x="106.0" y="246.84" width="53.5" height="52.800000000000004" fill="#1f2937"/><rect x="159.0" y="246.84" width="53.5" height="52.800000000000004" fill="#FACC15"/><rect x="212.0" y="246.84" width="53.5" height="52.800000000000004" fill="#1f2937"/><rect x="265.0" y="246.84" width="53.5" height="52.800000000000004" fill="#FACC15"/><rect x="318.0" y="246.84" width="53.5" height="52.800000000000004" fill="#1f2937"/><rect x="371.0" y="246.84" width="53.5" height="52.800000000000004" fill="#FACC15"/><rect x="424.0" y="246.84" width="53.5" height="52.800000000000004" fill="#1f2937"/><rect x="477.0" y="246.84" width="53.5" height="52.800000000000004" fill="#FACC15"/></g></g></g>
+<circle class="blink" cx="634" cy="355.8" r="8.6" fill="#EF4444"/><text x="652.0" y="364" font-size="24" font-weight="600" fill="#fff" stroke="#000" stroke-opacity=".55" stroke-width="3.8" paint-order="stroke">LIVE</text>
+<g transform="translate(875,417)" fill="#64748b"><circle cx="-60" r="11"/><circle cx="-20" r="11"/><circle cx="20" r="11" fill="#0D9488"/><circle cx="60" r="11"/></g>
+<g fill="#ecfeff" font-size="27" font-weight="600" text-anchor="middle"><text x="275" y="512">Passenger points the phone</text><text x="875" y="512">Driver sees the wheel on the car screen</text></g></svg>

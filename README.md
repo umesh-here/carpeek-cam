@@ -4,9 +4,7 @@ See your phone's back camera live on your car's Android Auto screen.
 
 A passenger holds the phone near the front-left wheel, and the driver sees the wheel and kerb on the dash while parking at crawling speed.
 
-| On the car screen | In the car's app list |
-|---|---|
-| ![Live camera feed on the Android Auto screen](.github/images/car-live.png) | ![CarPeek Cam in the Android Auto launcher](.github/images/car-launcher.png) |
+![A passenger points the phone at the front-left wheel, and the driver sees it live on the car screen](.github/images/how-it-works.svg)
 
 > **Status:** personal project, version 1.0. Tested and working in a Maruti Suzuki Brezza, and on Google's Desktop Head Unit (a car screen simulator) with a Samsung SM-G990E. A later fix for a crash when switching lenses quickly has not been tested on a phone yet.
 
@@ -19,6 +17,8 @@ A passenger holds the phone near the front-left wheel, and the driver sees the w
 - **Auto-stop** after 3 minutes (adjustable)
 - **Car pop-up** when the camera goes live; tap it to open the view
 - **Private by design:** the camera runs only while the app is open on the phone. The app doesn't save or upload video, and it doesn't ask for internet access.
+
+![The picture shows while the app is open, hides on the car screen above 10 km/h, and turns off when the app is closed](.github/images/when-it-shows.svg)
 
 ## Safety
 
