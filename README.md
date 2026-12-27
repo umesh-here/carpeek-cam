@@ -59,9 +59,19 @@ On Windows, use `gradlew.bat assembleDebug`.
 
 Don't reinstall while the app is open on the car screen, because Android Auto can freeze until you reconnect.
 
-### Getting it into a real car
+### Install it on a phone and use it in a car
 
-Installing over USB is enough for the Desktop Head Unit. A real car is stricter: Android Auto's "Unknown sources" setting [doesn't cover this type of app](https://developer.android.com/training/cars/testing), so the app should be installed from Google Play. Google's documented route for testing is a Play internal testing track, which skips the car app review. This project hasn't tried it yet.
+You don't need a computer for this part, only the APK file.
+
+1. Copy the APK to the phone and open it. If Android asks, allow your file app to install unknown apps.
+2. **Samsung phones:** if the install is blocked, turn off **Auto Blocker** in the phone's security settings, install the app, then turn it back on.
+3. Open the phone's **Android Auto** settings, scroll down and tap **Version** about 10 times to turn on developer mode.
+4. Open the **⋮** menu, choose **Developer settings** and turn on **Unknown sources**.
+5. Disconnect the phone from the car and connect it again. CarPeek Cam should be in the car's app list. If it isn't, look in Android Auto settings under **Customise launcher**.
+
+This has worked on multiple phones, but it isn't guaranteed. Google says "Unknown sources" [doesn't cover this type of app](https://developer.android.com/training/cars/testing), so it may not appear on every phone, and an Android Auto update could stop it working.
+
+Only install an APK that you built yourself or got from this repository.
 
 ## Settings
 
