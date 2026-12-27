@@ -13,6 +13,20 @@ android {
         versionCode 1
         versionName '1.0'
     }
+
+    // The signing key is never in the repo: GitHub Actions passes it in from encrypted secrets
+    def keystore = System.getenv('SIGNING_KEYSTORE')
+    if (keystore) {
+        signingConfigs {
+            release {
+                storeFile file(keystore)
+                storePassword System.getenv('SIGNING_PASSWORD')
+                keyAlias 'carpeek-cam'
+                keyPassword System.getenv('SIGNING_PASSWORD')
+            }
+        }
+        buildTypes.release.signingConfig = signingConfigs.release
+    }
 }
 
 dependencies {
