@@ -10,7 +10,7 @@ A passenger holds the phone near the front-left wheel, and the driver sees the w
 
 ![A passenger points the phone at the front-left wheel, and the driver sees it live on the car screen](.github/images/how-it-works.svg)
 
-> **Status:** personal project, version 1.0. It isn't tied to any car brand and should work in any car with Android Auto. So far it has been tested on multiple phones, in a real car (including the speed limit while driving), and on Google's Desktop Head Unit (a car screen simulator).
+> **Status:** version 1.0, tested live in a real car and on multiple phones. It should work in any car with Android Auto.
 
 ## Features
 
