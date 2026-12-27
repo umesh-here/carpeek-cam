@@ -8,7 +8,7 @@ A passenger holds the phone near the front-left wheel, and the driver sees the w
 |---|---|
 | ![Live camera feed on the Android Auto screen](.github/images/car-live.png) | ![CarPeek Cam in the Android Auto launcher](.github/images/car-launcher.png) |
 
-> **Status:** personal project, version 1.0. The current build has been tested on Google's Desktop Head Unit (a car screen simulator) with a Samsung SM-G990E. An earlier build worked in a Maruti Suzuki Brezza, but this one has not been tested in a real car yet.
+> **Status:** personal project, version 1.0. Tested and working in a Maruti Suzuki Brezza, and on Google's Desktop Head Unit (a car screen simulator) with a Samsung SM-G990E. A later fix for a crash when switching lenses quickly has not been tested on a phone yet.
 
 ## Features
 
