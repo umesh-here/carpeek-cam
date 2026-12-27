@@ -132,3 +132,7 @@ adb logcat -s WheelCam
 - On Android 11 and 12, the car pop-up doesn't appear.
 - 1920 x 1080 may not reach 30 fps. The test phone measured 16 to 28 fps.
 - The app targets Android 14 (API 34) and needs updating before it can be uploaded to Google Play.
+
+## Licence
+
+Free to use, change and share under the [MIT licence](LICENSE).
