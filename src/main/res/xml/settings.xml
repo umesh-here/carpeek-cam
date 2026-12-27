@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory android:title="Picture">
+        <ListPreference
+            android:defaultValue="15"
+            android:entries="@array/fps_labels"
+            android:entryValues="@array/fps_values"
+            android:key="fps"
+            android:summary="%s"
+            android:title="Frame rate" />
+        <ListPreference
+            android:defaultValue="921600"
+            android:entries="@array/quality_labels"
+            android:entryValues="@array/quality_values"
+            android:key="quality"
+            android:summary="%s"
+            android:title="Picture quality" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="fill"
+            android:summaryOff="Whole picture, with black bars"
+            android:summaryOn="Fills the car screen, edges cropped"
+            android:title="Fill the car screen" />
+        <ListPreference
+            android:defaultValue="-1"
+            android:entries="@array/rotation_labels"
+            android:entryValues="@array/rotation_values"
+            android:key="rotation"
+            android:summary="%s"
+            android:title="Rotation on the car screen" />
+        <SwitchPreference
+            android:defaultValue="false"
+            android:key="wide"
+            android:summary="Shows more of the wheel and kerb up close"
+            android:title="Start with the wide lens" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Battery and safety">
+        <ListPreference
+            android:defaultValue="3"
+            android:entries="@array/timer_labels"
+            android:entryValues="@array/timer_values"
+            android:key="timer"
+            android:summary="%s"
+            android:title="Stop automatically after" />
+        <ListPreference
+            android:defaultValue="10"
+            android:entries="@array/speed_labels"
+            android:entryValues="@array/speed_values"
+            android:key="speed"
+            android:summary="%s"
+            android:title="Hide the feed on the car screen above" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Car screen">
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="popup"
+            android:summary="Shows a tap-to-view pop-up in the car when the camera starts"
+            android:title="Pop-up when live" />
+        <SwitchPreference
+            android:defaultValue="false"
+            android:key="car_buttons"
+            android:summary="Adds Torch and Wide buttons to the panel on the car screen; the panel gets bigger"
+            android:title="Buttons on the car screen" />
+        <SwitchPreference
+            android:defaultValue="false"
+            android:key="debug"
+            android:summary="Frame rate and GPS speed in the corner"
+            android:title="Show technical details" />
+    </PreferenceCategory>
+</PreferenceScreen>

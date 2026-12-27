@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Monochrome car silhouette for the status bar and the car pop-up -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="58"
+        android:pivotY="54"
+        android:scaleX="1.6"
+        android:scaleY="1.6">
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M50,27h16a7,7 0,0 1,7 7v40a7,7 0,0 1,-7 7h-16a7,7 0,0 1,-7 -7v-40a7,7 0,0 1,7 -7zM48,40h20l-2,9h-16zM50,62h16l2,8h-20z" />
+    </group>
+</vector>
