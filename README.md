@@ -1,0 +1,124 @@
+# CarPeek Cam
+
+See your phone's back camera live on your car's Android Auto screen.
+
+A passenger holds the phone near the front-left wheel, and the driver sees the wheel and kerb on the dash while parking at crawling speed.
+
+| On the car screen | In the car's app list |
+|---|---|
+| ![Live camera feed on the Android Auto screen](.github/images/car-live.png) | ![CarPeek Cam in the Android Auto launcher](.github/images/car-launcher.png) |
+
+> **Status:** personal project, version 1.0. The current build has been tested on Google's Desktop Head Unit (a car screen simulator) with a Samsung SM-G990E. An earlier build worked in a Maruti Suzuki Brezza, but this one has not been tested in a real car yet.
+
+## Features
+
+- **Live view** on the phone and the car screen at the same time
+- **Torch and wide lens**, switched from the phone or, if you turn it on, from the car screen
+- **Automatic rotation**, so the picture stays upright however the phone is held
+- **Speed limit:** hides the picture on the car screen above 10 km/h (adjustable)
+- **Auto-stop** after 3 minutes (adjustable)
+- **Car pop-up** when the camera goes live; tap it to open the view
+- **Private by design:** the camera runs only while the app is open on the phone. The app doesn't save or upload video, and it doesn't ask for internet access.
+
+## Safety
+
+- Use it only for parking or at crawling speed. The driver is always responsible for checking around the car.
+- The person holding the phone must stay clear of the wheels and the car's path.
+- **The speed limit needs GPS.** With no GPS speed (for example in a basement), or without precise location permission, the picture stays visible at any speed. Turn on "Show technical details" to see whether the app has a speed reading.
+
+## How to use it
+
+1. Connect the phone to Android Auto.
+2. Open **CarPeek Cam** on the phone and allow camera, precise location and notifications.
+3. On the car screen, tap the pop-up or open CarPeek Cam from the app list.
+4. Point the phone at the wheel.
+5. Press **STOP**, or leave the app, to turn the camera off.
+
+## Build and install
+
+You need:
+
+- JDK 17 or newer
+- Android SDK with platform 36
+- A phone with Android 11 or newer and Android Auto (Car API level 7 or newer)
+
+Tell Gradle where the Android SDK is, either with the `ANDROID_HOME` environment variable or with a `local.properties` file in the project folder:
+
+```properties
+sdk.dir=/path/to/android-sdk
+```
+
+Then build and install:
+
+```bash
+./gradlew assembleDebug
+adb install -r build/outputs/apk/debug/carpeek-cam-debug.apk
+```
+
+On Windows, use `gradlew.bat assembleDebug`.
+
+Don't reinstall while the app is open on the car screen, because Android Auto can freeze until you reconnect.
+
+### Getting it into a real car
+
+Installing over USB is enough for the Desktop Head Unit. A real car is stricter: Android Auto's "Unknown sources" setting [doesn't cover this type of app](https://developer.android.com/training/cars/testing), so the app should be installed from Google Play. Google's documented route for testing is a Play internal testing track, which skips the car app review. This project hasn't tried it yet.
+
+## Settings
+
+| Setting | Default | Choices |
+|---|---|---|
+| Frame rate | 15 fps | 10, 15, 24, 30 |
+| Picture quality | 1280 x 720 | 640 x 480, 1280 x 720, 1920 x 1080 |
+| Fill the car screen | On | On (crops edges), Off (black bars) |
+| Rotation on the car screen | Automatic | Automatic, 0°, 90°, 180°, 270° |
+| Start with the wide lens | Off | On, Off |
+| Stop automatically after | 3 minutes | 1, 3, 5, 10 minutes, Never |
+| Hide the feed on the car screen above | 10 km/h | 5, 10, 15, 20 km/h |
+| Pop-up when live | On | On, Off |
+| Buttons on the car screen | Off | On, Off |
+| Show technical details | Off | On, Off |
+
+Opening Settings stops the camera. Changes apply when you go back.
+
+## How it works
+
+Everything runs on the phone. The car only displays what Android Auto sends it.
+
+```text
+Phone camera ──► CameraFeed ──► WheelCamActivity ──► FrameHub ──┬──► phone screen
+                                 (speed limit,                  └──► WheelCamScreen (car)
+                                  rotation, timer)
+```
+
+The code is in `src/main/java/dev/umesh/wheelcam/`. The app used to be called Wheel Cam, so the code keeps that name.
+
+| File | What it does |
+|---|---|
+| `WheelCamActivity` | Phone screen: permissions, timer, GPS speed, rotation, pop-up |
+| `CameraFeed` | Opens and closes the camera, reads frames, controls torch and lens |
+| `FrameHub` | Passes each frame from the phone side to the car side |
+| `WheelCamScreen` | Draws the picture on the car screen |
+| `WheelCamService` | Connects the app to Android Auto |
+| `SpeedGate` | Decides when to hide the picture because of speed |
+| `Settings`, `SettingsActivity` | Saved choices and the settings screen |
+
+### Tests and logs
+
+Check the speed limit logic (no phone needed):
+
+```bash
+java src/main/java/dev/umesh/wheelcam/SpeedGate.java
+```
+
+Watch the app's log on a connected phone:
+
+```bash
+adb logcat -s WheelCam
+```
+
+## Known limits
+
+- **Not suitable for a public Play Store release as it is.** Google's [car app quality rules](https://developer.android.com/docs/quality-guidelines/car-app-quality) don't allow video on the car screen for this type of app.
+- On Android 11 and 12, the car pop-up doesn't appear.
+- 1920 x 1080 may not reach 30 fps. The test phone measured 16 to 28 fps.
+- The app targets Android 14 (API 34) and needs updating before it can be uploaded to Google Play.
