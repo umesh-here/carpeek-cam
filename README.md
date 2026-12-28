@@ -1,14 +1,24 @@
 # CarPeek Cam
 
-See your phone's back camera live on your car's Android Auto screen.
+See any side of your car from the driver's seat. CarPeek Cam shows your phone's back camera live on the Android Auto screen while you park.
 
 [![Download the APK](.github/images/download-button.svg)](https://github.com/umesh-here/carpeek-cam/releases/latest/download/carpeek-cam.apk)
 
 For Android 11 or newer. After downloading, follow the [install steps](#install-it-on-a-phone-and-use-it-in-a-car). All versions are on the [Releases page](https://github.com/umesh-here/carpeek-cam/releases).
 
-A passenger holds the phone near the front-left wheel, and the driver sees the wheel and kerb on the dash while parking at crawling speed.
+https://github.com/user-attachments/assets/447b4e8f-db7d-4cd8-ba91-10b183a58ff2
 
-![A passenger points the phone at the front-left wheel, and the driver sees it live on the car screen](.github/images/how-it-works.svg)
+*Animated demo, 35 seconds, no sound.*
+
+## What you can use it for
+
+- **Tight parking:** a friend stands outside and points the phone at the corner you can't see. You watch the gap on the car screen.
+- **Any side of the car:** front, rear, wheels, kerb or doors. Just move the phone.
+- **On your own:** put the phone in a mount and see what its camera sees. It's a live view only, not a dash cam, because the app doesn't record.
+
+A person or a phone mount inside the car holds the phone. It isn't fixed to the outside of the car.
+
+![Example: a passenger points the phone at a wheel, and the driver sees it live on the car screen](.github/images/how-it-works.svg)
 
 > **Status:** version 1.0, tested live in a real car and on multiple phones. It should work in any car with Android Auto.
 
@@ -27,7 +37,7 @@ A passenger holds the phone near the front-left wheel, and the driver sees the w
 ## Safety
 
 - Use it only for parking or at crawling speed. The driver is always responsible for checking around the car.
-- The person holding the phone must stay clear of the wheels and the car's path.
+- The person holding the phone must stand to the side, clear of the wheels, and never in the car's path. Stop the car if you can't see them.
 - **The speed limit needs GPS.** With no GPS speed (for example in a basement), or without precise location permission, the picture stays visible at any speed. Turn on "Show technical details" to see whether the app has a speed reading.
 
 ## How to use it
@@ -35,7 +45,7 @@ A passenger holds the phone near the front-left wheel, and the driver sees the w
 1. Connect the phone to Android Auto.
 2. Open **CarPeek Cam** on the phone and allow camera, precise location and notifications.
 3. On the car screen, tap the pop-up or open CarPeek Cam from the app list.
-4. Point the phone at the wheel.
+4. Point the phone at the part of the car you want to see, or put it in a mount.
 5. Press **STOP**, or leave the app, to turn the camera off.
 
 ## Build and install
@@ -140,6 +150,15 @@ adb logcat -s WheelCam
 - 1920 x 1080 may not reach 30 fps. The test phone measured 16 to 28 fps.
 - The app targets Android 14 (API 34) and needs updating before it can be uploaded to Google Play.
 
+## Credits
+
+The demo video uses these 3D models:
+
+- Car: ["Suzuki Swift"](https://sketchfab.com/3d-models/suzuki-swift-218c3c0c6afd4d0eb343bd50d8868fd0) by Casacade Models, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified (badges removed, colours changed)
+- People: [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), MIT licence
+
+CarPeek Cam isn't connected with Suzuki, Google or Microsoft.
+
 ## Licence
 
-Free to use, change and share under the [MIT licence](LICENSE).
+The app is free to use, change and share under the [MIT licence](LICENSE).
